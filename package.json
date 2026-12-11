@@ -1,0 +1,11 @@
+
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "description": "Practica final DevOps CI/CD con GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
